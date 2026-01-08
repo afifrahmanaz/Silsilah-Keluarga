@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.texture-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCGbgTQU2qPesagjtkLYWs3pzjrUqsd3IsjIbEYz3QgHoJiAgFY8pvo-777AMzNaE-lLVLqE9BV43JYPp4mMgY1EcfYzG33sljtDJMEygKExWP5wpXapQRBEneQXuquhenYZlXmtVDHl6rsqjcw7XMujQWgZGHPOq5Sb84pSC7eNyMjSbk3zYKrRsyofbzl09_zbJRlCzr3kYFf8N6KWos-sTvci4ot4FQo3Rz6DTQzTO6gYifu0r4kOQPhtYgb_rfx9P4MDM0z6PQ);
+}
+
+.texture-overlay-original {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuA_jibj9l2bCvcsD-4R3BYh8nGEiKHMXKgBODCaRHd49pbYmmDcHmpwvYcrhpR57vC-14NQLZEggjj6dyDDO8rrT1WAtWo5p2aMW7h2J35BI_8XdQPvQRx0K75umrpgdAMhcOE4ZVA-_BrvJo0koyNyqbBpe-UDH0uv2cOVGtY33VlqPaz5krTYyGSchLGHkz4uDpw7ZWNxeph04ql_R0KD3xnpDzlA_V9XrMIyzMCKuy9bBh1WTaNsUvkrxce8yKpASgOQVwbgEvs);
+    pointer-events: none;
+}
