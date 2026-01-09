@@ -14,3 +14,98 @@
     background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuA_jibj9l2bCvcsD-4R3BYh8nGEiKHMXKgBODCaRHd49pbYmmDcHmpwvYcrhpR57vC-14NQLZEggjj6dyDDO8rrT1WAtWo5p2aMW7h2J35BI_8XdQPvQRx0K75umrpgdAMhcOE4ZVA-_BrvJo0koyNyqbBpe-UDH0uv2cOVGtY33VlqPaz5krTYyGSchLGHkz4uDpw7ZWNxeph04ql_R0KD3xnpDzlA_V9XrMIyzMCKuy9bBh1WTaNsUvkrxce8yKpASgOQVwbgEvs);
     pointer-events: none;
 }
+
+.album-stack::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: #FDFBF7;
+    border: 1px solid rgba(140, 115, 53, 0.15);
+    z-index: -1;
+    transform: rotate(3deg);
+    border-radius: 0.125rem;
+    transition: transform 0.3s ease;
+}
+
+.group:hover .album-stack::before {
+    transform: rotate(5deg) scale(1.02);
+}
+
+.album-stack::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: #FDFBF7;
+    border: 1px solid rgba(140, 115, 53, 0.15);
+    z-index: -2;
+    transform: rotate(-2deg);
+    border-radius: 0.125rem;
+    transition: transform 0.3s ease;
+}
+
+.group:hover .album-stack::after {
+    transform: rotate(-4deg) scale(1.02);
+}
+
+/* Silsilah Section Styles */
+.diagram-line {
+    stroke-dasharray: 2000;
+    stroke-dashoffset: 2000;
+    animation: flowLine 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    stroke: #8C705F;
+    stroke-width: 1.5px;
+    opacity: 0.6;
+}
+
+@keyframes flowLine {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.line-delay-1 {
+    animation-delay: 0.3s;
+}
+
+.line-delay-2 {
+    animation-delay: 0.8s;
+}
+
+.line-delay-3 {
+    animation-delay: 1.4s;
+}
+
+.line-delay-4 {
+    animation-delay: 2.0s;
+}
+
+.card-modern {
+    transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    border: 4px solid #FDFBF7;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.card-modern:hover {
+    transform: translateY(-4px) scale(1.02) rotate(1deg);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    z-index: 20;
+    border-color: #FFF;
+}
+
+.vintage-photo {
+    filter: sepia(0.6) contrast(1.1) brightness(0.95);
+    transition: filter 0.5s ease;
+}
+
+.card-modern:hover .vintage-photo {
+    filter: sepia(0.2) contrast(1.05) brightness(1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
